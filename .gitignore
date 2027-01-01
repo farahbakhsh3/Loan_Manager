@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Local Android signing material (never commit)
+keystore.properties
+*.jks
+*.keystore
